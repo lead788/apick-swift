@@ -121,7 +121,7 @@ final class ClientTests: XCTestCase {
     }
 
     func testUnknownServiceAndTableSize() async throws {
-        XCTAssertGreaterThanOrEqual(ApickService.table.count, 200)
+        XCTAssertEqual(ApickService.table.count, 217)
         let (client, box) = try makeClient(jsonResponse(["data": [:]]))
         do { _ = try await client.callJSON("doesNotExist"); XCTFail() } catch is ApickError {}
         XCTAssertTrue(box.requests.isEmpty)

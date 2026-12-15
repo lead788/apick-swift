@@ -796,11 +796,6 @@ extension ApickClient {
         try await callJSON("requestResidentRegistrationCho", params, idempotencyKey: idempotencyKey)
     }
 
-    /// POST /rest/req_gov24_bundle
-    public func requestGov24Bundle(_ params: [String: Any] = [:], idempotencyKey: String? = nil) async throws -> ApickResponse {
-        try await callJSON("requestGov24Bundle", params, idempotencyKey: idempotencyKey)
-    }
-
     /// POST /rest/req_vehicle_register_doc
     public func requestVehicleRegisterDoc(_ params: [String: Any] = [:], idempotencyKey: String? = nil) async throws -> ApickResponse {
         try await callJSON("requestVehicleRegisterDoc", params, idempotencyKey: idempotencyKey)
@@ -809,16 +804,6 @@ extension ApickClient {
     /// POST /rest/req_nps_bundle
     public func requestNpsBundle(_ params: [String: Any] = [:], idempotencyKey: String? = nil) async throws -> ApickResponse {
         try await callJSON("requestNpsBundle", params, idempotencyKey: idempotencyKey)
-    }
-
-    /// POST /rest/req_hometax_bundle
-    public func requestHometaxBundle(_ params: [String: Any] = [:], idempotencyKey: String? = nil) async throws -> ApickResponse {
-        try await callJSON("requestHometaxBundle", params, idempotencyKey: idempotencyKey)
-    }
-
-    /// POST /rest/req_hometax_biz_bundle
-    public func requestHometaxBizBundle(_ params: [String: Any] = [:], idempotencyKey: String? = nil) async throws -> ApickResponse {
-        try await callJSON("requestHometaxBizBundle", params, idempotencyKey: idempotencyKey)
     }
 
     /// POST /rest/req_efine_license_info

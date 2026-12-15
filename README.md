@@ -3,9 +3,9 @@
 [![ci](https://github.com/lead788/apick-swift/actions/workflows/ci.yml/badge.svg)](https://github.com/lead788/apick-swift/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-사업자 정보 조회, 신분증 진위확인, OCR, 웹페이지→Markdown 변환, 택배 조회, 등기 발급 등 **에이픽 RESTful API 220여 개**를 인증키만 넣어 호출하는 Swift 패키지입니다. `URLSession`과 async/await 만 쓰며 외부 의존성이 없습니다(macOS·iOS·Linux).
+사업자 정보 조회, 신분증 진위확인, OCR, 웹페이지→Markdown 변환, 택배 조회, 등기 발급 등 **에이픽 RESTful API 217개**를 인증키만 넣어 호출하는 Swift 패키지입니다. `URLSession`과 async/await 만 쓰며 외부 의존성이 없습니다(macOS·iOS·Linux).
 
-A dependency-free Swift package for the **220+ APICK REST services**, built on `URLSession` and async/await.
+A dependency-free Swift package for the **217 APICK REST services**, built on `URLSession` and async/await.
 
 - 인증키 발급 / Get a key: <https://apick.app>
 - 개발가이드 / API docs: <https://apick.app/dev_guide>
