@@ -41,7 +41,7 @@ final class ApickURLSessionTransport: NSObject, URLSessionTaskDelegate {
 
 /// 에이픽 RESTful API 클라이언트. 인증키는 https://apick.app 에서 발급받습니다.
 public final class ApickClient {
-    public static let version = "1.0.0"
+    public static let version = "1.0.1"
     public static let defaultBaseURL = "https://apick.app"
 
     private let apiKey: String
